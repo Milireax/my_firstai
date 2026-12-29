@@ -1,10 +1,4 @@
-import torch
-from torchvision import datasets
-import torchvision.transforms as transforms
 import torch.nn as nn
-import torch.nn.functional as F
-
-x = torch.randn(64, 1 ,28, 28)
 
 class DigitClassifier(nn.Module):
     def __init__(self):
@@ -15,16 +9,11 @@ class DigitClassifier(nn.Module):
         self.l2 = nn.Linear(128, 10)
 
     def forward(self, input):
-        s = self.Flat(input)
-        print(f"s.shape: , s.size: {s.size()}")
+        s = self.flat(input)
         m = self.l1(s)
-        print(f"m.shape: , m.size: {m.size()}")
-        n = self.Fun(m)
-        print(f"n.shape: , n.size: {n.size()}")
+        n = self.fun(m)
         output = self.l2(n)
         return output
 
-n = DigitClassifier()
-print(n(x).size())
 
 

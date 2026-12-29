@@ -14,7 +14,7 @@ This repository is based on the [official PyTorch documentation and tutorials](h
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Milireax/my_firstai
    cd my_firstai
    ```
 

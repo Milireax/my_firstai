@@ -5,7 +5,7 @@ from brain import DigitClassifier
 import torch
 import torch.nn as nn
 
-PATH = './ai_model'
+PATH = './ai_model.pth'
 
 training_data = datasets.MNIST(
     root="./data", 

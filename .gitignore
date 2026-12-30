@@ -3,4 +3,4 @@
 __pycache__/
 .pyc
 data
-ai_model
+ai_model.pth

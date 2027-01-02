@@ -9,6 +9,7 @@ This repository is based on the [official PyTorch documentation and tutorials](h
 * `brain.py` — defines the neural network architecture (layers, activation functions, and forward pass).
 * `train.py` — handles MNIST dataset loading, the training loop, and model evaluation.
 * `requirements.txt` — lists the Python dependencies required to run the project.
+* `site/` — browser-based interactive canvas UI for testing the exported ONNX model via ONNX Runtime Web (generated with AI assistance).
 
 ## Installation & Usage
 
@@ -46,3 +47,10 @@ This repository is based on the [official PyTorch documentation and tutorials](h
    ```bash
    python train.py
    ```
+
+5. **Export the model to ONNX**
+   ```bash
+   python export_onnx.py
+   ```
+## Web Demo & AI Notice
+The browser interface in `site/` (intended for GitHub Pages) was written with AI assistance. The core PyTorch model architecture, training pipeline, and ONNX export remain my own work.

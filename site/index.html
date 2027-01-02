@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>my_firstai — MNIST Lab</title>
+  <link rel="stylesheet" href="./styles.css" />
+  <script src="https://cdn.jsdelivr.net/npm/onnxruntime-web/dist/ort.min.js"></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top">
+      <div>
+        <h1>my_firstai</h1>
+        <p class="sub">Browser CNN inference via ONNX Runtime Web</p>
+      </div>
+      <span id="status" class="badge">loading model...</span>
+    </header>
+
+    <section class="grid">
+      <div class="panel">
+        <div class="canvas-wrap">
+          <canvas id="drawCanvas" width="280" height="280"></canvas>
+        </div>
+        <div class="actions">
+          <button id="clearBtn" type="button">Clear</button>
+          <label class="toggle">
+            <input id="autoNorm" type="checkbox" checked />
+            Center of mass
+          </label>
+        </div>
+      </div>
+
+      <div class="panel side">
+        <div class="readout">
+          <div>
+            <div class="label">Prediction</div>
+            <div id="predDigit" class="digit">—</div>
+          </div>
+          <div class="preview-box">
+            <div class="label">Input 28×28</div>
+            <canvas id="previewCanvas" width="28" height="28"></canvas>
+          </div>
+        </div>
+
+        <div id="bars" class="bars"></div>
+      </div>
+    </section>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

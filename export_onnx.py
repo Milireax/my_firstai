@@ -16,4 +16,5 @@ torch.onnx.export(
     input_names=["inputs"],
     output_names=["outputs"],
     dynamic_axes={"inputs": {0: "batch_size"},
-                  "outputs": {0: "batch_size"}})
+                  "outputs": {0: "batch_size"}},
+    external_data=False)
